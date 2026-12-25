@@ -1,0 +1,98 @@
+[
+    {
+        "_id": {
+            "$oid": "6b2c956ff319b94f2dacd44e"
+        },
+        "name": "kadiye",
+        "age": 32,
+        "state": "galmudug",
+        "district": "adado"
+    },
+    {
+        "_id": {
+            "$oid": "6b2c956ff319b94f2dacd44f"
+        },
+        "name": "dahiye",
+        "age": 23,
+        "state": "puntland",
+        "distract": "dangoranyo"
+    },
+    {
+        "_id": {
+            "$oid": "6b2c956ff319b94f2dacd450"
+        },
+        "name": "daadir",
+        "age": 35,
+        "state": "jubaland",
+        "distract": "afmadow"
+    },
+    {
+        "_id": {
+            "$oid": "6b2c956ff319b94f2dacd452"
+        },
+        "name": "madkeer",
+        "age": 36,
+        "state": "koonfur-galbeed",
+        "distract": "diinsoor"
+    },
+    {
+        "_id": {
+            "$oid": "6b2c956ff319b94f2dacd453"
+        },
+        "name": "buneyste",
+        "age": 30,
+        "state": "banadir",
+        "district": "yaaqshiid"
+    },
+    {
+        "_id": {
+            "$oid": "6b2c9d5caa9b8885efd69205"
+        },
+        "name": "kadiye",
+        "age": 22,
+        "state": "galmudug",
+        "email": "kadiye@email.com ",
+        "courses": [
+            "math",
+            "chemistery",
+            "english",
+            "biology",
+            "arabic"
+        ]
+    },
+    {
+        "_id": {
+            "$oid": "6b2c9d5caa9b8885efd69206"
+        },
+        "name": "daadir",
+        "age": 34,
+        "state": "puntland",
+        "email": "daadir@gmail.com",
+        "courses": [
+            "Pyhon",
+            "C++",
+            "C#"
+        ]
+    },
+    {
+        "_id": {
+            "$oid": "6b2c9d5caa9b8885efd69207"
+        },
+        "name": "madker",
+        "age": 25,
+        "state": "koonfur-galbeed",
+        "email": "madker@gmail.com",
+        "courses": [
+            "html",
+            "css",
+            "tailwindCss",
+            "github"
+        ],
+        "address": {
+            "city": "beydhabo",
+            "street1": "shati-gadud-st12",
+            "street2": "isha-beydhabo",
+            "postaCode": "BD-18298"
+        }
+    }
+]
