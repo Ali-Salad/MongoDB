@@ -1,0 +1,57 @@
+[
+    {
+        "_id": {
+            "$oid": "6b2c9d5caa9b8885efd69205"
+        },
+        "name": "Khalid",
+        "age": 22,
+        "state": "galmudug",
+        "email": "khalid@gmail.com",
+        "courses": [
+            "math",
+            "english",
+            "biology",
+            "arabic"
+        ],
+        "points": 100
+    },
+    {
+        "_id": {
+            "$oid": "6b2c9d5caa9b8885efd69207"
+        },
+        "name": "tawane",
+        "age": 19,
+        "state": "hirshabeele",
+        "email": "tawane@gmail.com",
+        "courses": [
+            "html",
+            "css",
+            "tailwindCss",
+            "github"
+        ],
+        "address": {
+            "city": "beled-weyne",
+            "street1": "waberi",
+            "street2": "beled-weyne Hospital",
+            "postaCode": "BW-18598"
+        },
+        "points": 100
+    },
+    {
+        "_id": {
+            "$oid": "6b2df27fa6cdf61658b64ac2"
+        },
+        "name": "raage",
+        "age": 56,
+        "distract": "labi-hiiraan",
+        "state": "galmudug",
+        "courses": [
+            "react",
+            "database",
+            "github",
+            "vscode"
+        ],
+        "email": "raage@gmail.com",
+        "points": 100
+    }
+]
